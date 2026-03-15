@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upsell Voomp</title>
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 400px;
+      padding: 24px;
+      background: #ffffff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+
+    .upsell-button {
+      cursor: pointer;
+      background: #FF3F4A;
+      border: 2px solid #FF3F4A;
+      border-radius: 4px;
+      color: #ffffff;
+      font-size: 18px;
+      width: 300px;
+      height: 50px;
+      max-width: 100%;
+    }
+
+    .not-buy-link {
+      cursor: pointer;
+      display: flex;
+      justify-content: center;
+      font-family: Montserrat, Arial, sans-serif;
+      color: #333333;
+      font-size: 13px;
+      width: 300px;
+      max-width: 100%;
+      margin: 14px auto 0;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <button
+      class="upsell-button"
+      data-voomp-upsell="31"
+      data-voomp-one-click="true"
+    >
+      Meu Botão
+    </button>
+
+    <a
+      id="not-buy-link"
+      class="not-buy-link"
+      data-voomp-not-buy-link="31"
+      href=""
+    >
+      não quero a oferta
+    </a>
+  </div>
+
+  <script>
+    (function (w, d, s, t) {
+      if (w._voompUp) return;
+      w._voompUp = t;
+      var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s);
+      j.async = true;
+      j.src = "https://pay-hml2.voompcreators.net.br/assets/upsell.js?v=" + t;
+      f.parentNode.insertBefore(j, f);
+    })(window, document, "script", Date.now());
+  </script>
+</body>
+</html>
